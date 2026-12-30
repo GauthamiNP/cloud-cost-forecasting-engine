@@ -1,0 +1,8 @@
+pandas>=2.2,<4
+numpy>=2.0,<3
+scikit-learn>=1.5,<2
+statsmodels>=0.14.4,<0.16
+prophet>=1.1.6,<2
+xgboost-cpu>=3.0,<4
+plotly>=6,<8
+streamlit>=1.50,<2
