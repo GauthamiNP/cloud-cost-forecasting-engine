@@ -2,6 +2,8 @@
 
 Forecast AWS spend, catch unusual costs and see budget overruns before they happen.
 
+**[Open the live app](https://cloud-cost-forecasting-engine.streamlit.app)**
+
 The app reads an AWS-style billing export, predicts daily and monthly cost, flags anomalies, checks
 budgets against the forecast, suggests savings and lets you test what-if scenarios. It ships with
 two years of synthetic billing data, so it runs without an AWS account.
