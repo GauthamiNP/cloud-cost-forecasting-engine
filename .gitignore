@@ -6,3 +6,7 @@ __pycache__/
 data/
 *.db
 .streamlit/secrets.toml
+s3_report.json
+ec2_report.json
+ec2_demo_state.json
+ec2_log.txt

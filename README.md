@@ -83,6 +83,7 @@ These numbers describe synthetic data. Real bills are messier, so expect lower a
 
 ```
 costengine/        engine: generator, ingest, store, forecasting, anomaly, budgets, recommend, simulate
+aws_lab/           temporary EC2 and S3 test runs with cleanup
 views/             one file per dashboard page
 ui.py              shared state, caching and chart styling
 streamlit_app.py   entry point
@@ -94,6 +95,35 @@ tests/             engine and dashboard tests
 1. Sign in at [share.streamlit.io](https://share.streamlit.io) and choose **Create app**.
 2. Pick this repository, the `main` branch and `streamlit_app.py`.
 3. Deploy. No secrets are needed.
+
+## Tested on AWS
+
+The live app runs on Streamlit. On 30 December 2026 I also deployed it to AWS for a short test on
+the Free plan, then deleted everything.
+
+| Test | Result |
+|---|---|
+| **EC2** | The full dashboard ran on one `t3.small` server in `us-east-2` for 21 minutes. It was ready in 2.5 minutes, and all 40 tests passed on the server |
+| **S3** | The synthetic dataset went to a private bucket through a user limited to one folder. The download matched, and other access was refused |
+| **Cleanup** | The scripts confirmed that no server, disk, firewall, network, bucket or user was left |
+| **Estimated EC2 credits** | $0.009, and at most $0.037 |
+| **Actual credits** | Pending. AWS takes about a day to report usage |
+
+![The server running in the EC2 console](docs/aws/ec2-running.png)
+
+Only my own IP address could open the server, it had no SSH access, and it was set to delete itself
+after two hours.
+
+To repeat it, use an AWS account on the Free plan, open **CloudShell** in the AWS console and run:
+
+```bash
+git clone https://github.com/GauthamiNP/cloud-cost-forecasting-engine.git
+cd cloud-cost-forecasting-engine/aws_lab
+python3 ec2_demo.py start      # shows the cost and waits for yes
+python3 ec2_demo.py finish     # deletes everything and prints a report
+```
+
+[The AWS guide](docs/aws.md) has the full steps, the S3 test, more screenshots and cost details.
 
 ## Tests
 
