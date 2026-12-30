@@ -111,6 +111,27 @@ the Free plan, then deleted everything.
 
 ![The server running in the EC2 console](docs/aws/ec2-running.png)
 
+Every page of the dashboard while it ran on that server. The address is hidden. Select a picture to
+enlarge it.
+
+<table>
+<tr>
+<td width="50%"><b>Overview</b><br><a href="docs/aws/app-overview.png"><img src="docs/aws/app-overview.png" alt="Overview page running on EC2"></a></td>
+<td width="50%"><b>Forecast</b><br><a href="docs/aws/app-forecast.png"><img src="docs/aws/app-forecast.png" alt="Forecast page running on EC2"></a></td>
+</tr>
+<tr>
+<td width="50%"><b>Anomalies</b><br><a href="docs/aws/app-anomalies.png"><img src="docs/aws/app-anomalies.png" alt="Anomalies page running on EC2"></a></td>
+<td width="50%"><b>Budgets</b><br><a href="docs/aws/app-budgets.png"><img src="docs/aws/app-budgets.png" alt="Budgets page running on EC2"></a></td>
+</tr>
+<tr>
+<td width="50%"><b>Savings</b><br><a href="docs/aws/app-savings.png"><img src="docs/aws/app-savings.png" alt="Savings page running on EC2"></a></td>
+<td width="50%"><b>What-if</b><br><a href="docs/aws/app-what-if.png"><img src="docs/aws/app-what-if.png" alt="What-if page running on EC2"></a></td>
+</tr>
+<tr>
+<td width="50%"><b>Data</b><br><a href="docs/aws/app-data.png"><img src="docs/aws/app-data.png" alt="Data page running on EC2"></a></td>
+</tr>
+</table>
+
 Only my own IP address could open the server, it had no SSH access, and it was set to delete itself
 after two hours.
 

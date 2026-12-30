@@ -29,9 +29,27 @@ IP addresses, resource IDs and account details are hidden in these screenshots.
 
 ![Install, tests and app start](aws/server-tests.png)
 ![The server in the EC2 console](aws/ec2-running.png)
-![Forecast page served from EC2](aws/app-forecast.png)
-![Anomalies page served from EC2](aws/app-anomalies.png)
 ![Cleanup report](aws/cleanup-report.png)
+
+All seven dashboard pages, served from EC2:
+
+<table>
+<tr>
+<td width="50%"><b>Overview</b><br><a href="aws/app-overview.png"><img src="aws/app-overview.png" alt="Overview page running on EC2"></a></td>
+<td width="50%"><b>Forecast</b><br><a href="aws/app-forecast.png"><img src="aws/app-forecast.png" alt="Forecast page running on EC2"></a></td>
+</tr>
+<tr>
+<td width="50%"><b>Anomalies</b><br><a href="aws/app-anomalies.png"><img src="aws/app-anomalies.png" alt="Anomalies page running on EC2"></a></td>
+<td width="50%"><b>Budgets</b><br><a href="aws/app-budgets.png"><img src="aws/app-budgets.png" alt="Budgets page running on EC2"></a></td>
+</tr>
+<tr>
+<td width="50%"><b>Savings</b><br><a href="aws/app-savings.png"><img src="aws/app-savings.png" alt="Savings page running on EC2"></a></td>
+<td width="50%"><b>What-if</b><br><a href="aws/app-what-if.png"><img src="aws/app-what-if.png" alt="What-if page running on EC2"></a></td>
+</tr>
+<tr>
+<td width="50%"><b>Data</b><br><a href="aws/app-data.png"><img src="aws/app-data.png" alt="Data page running on EC2"></a></td>
+</tr>
+</table>
 
 ### S3
 
